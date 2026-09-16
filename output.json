@@ -276,6 +276,49 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXn0RtzOH3ttRsILwBOtX0Ev7yow1uRIj_Eq2eDYMkKY4fdqkd5X2rJI1iU14sG0G4qyfApN0GViNLF0UM9WyeaboO6M9kw60mGi58vg4vyS7KVZByhAvg6A1lORYF3eI_z7tqNovA8qE=w408-h544-k-no"
       ]
+    },
+    {
+      "name": "Blue Dream Bread Saigon",
+      "category": [
+        "Coffee",
+        "Ăn vặt"
+      ],
+      "priceRange": {
+        "min": 100000,
+        "max": 200000,
+        "raw": "100k - 200k"
+      },
+      "address": "https://maps.app.goo.gl/WDLywm8PcadSNd2L9",
+      "realAddress": "67C Đinh Công Tráng, Tân Định",
+      "lat": 10.7891253708331,
+      "lng": 106.691703952771,
+      "openHours": "9:00 - 21:00",
+      "note": "Bánh và cafe",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    }
+  ],
+  "tanmy": [
+    {
+      "name": "Méo Meo Cat Cafe - Cafe thú cưng",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": 100000
+      },
+      "address": "https://maps.app.goo.gl/zNYh9AYffXh9NP8M6",
+      "realAddress": "27-29 Nguyễn Khắc Viện, Khu đô thị Phú Mỹ Hưng, Tân Mỹ",
+      "lat": 10.7287559480927,
+      "lng": 106.720381922003,
+      "openHours": "9:30 - 22:00",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "saigon": [
@@ -515,6 +558,26 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmObVm8irX5GRFyzHoisFzOyuh0Xa-4z0YPoeAJpZJHwTwKq3ZpzwLraWy-rJDPhJr7VoxHcC3_6KBTupDF_JcgU1OizfTinbdheKp6ejULioprrGwpnbu84nxgD8GPfCC3iiu0=w408-h271-k-no"
       ]
+    },
+    {
+      "name": "Nhà Của Mèo - cà phê việt",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": "100k"
+      },
+      "address": "https://maps.app.goo.gl/Qk542ySiskWQVMU36",
+      "realAddress": "13/9 Lê Thánh Tôn, Sài Gòn",
+      "lat": 10.7812659589141,
+      "lng": 106.705797195101,
+      "openHours": "9:30 - 22:30",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "giadinh": [
@@ -541,6 +604,26 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvLXyVhQS80POJzt1O6Sk1nHaOct7NyLcmbpSRGxH86pJOVIwSB6-h2SjVvAAvR15pTzMc5LjYxdoRM9cdB-6Rsk9xRWyUfy3PqNEPWIKWxtDHnhWwSTsMNRF56pobg9aGvAotqEkKGrra=w408-h272-k-no"
       ]
+    },
+    {
+      "name": "Mochi Cat Cafe, Hotel & Pet Shop",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": "100k"
+      },
+      "address": "https://maps.app.goo.gl/y1xPKzPEeJPk21Rc7",
+      "realAddress": "23-25 Phan Chu Trinh, Gia Định",
+      "lat": 10.8037602533394,
+      "lng": 106.701685393168,
+      "openHours": "8:00 - 22:00",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "tanthoihiep": [
@@ -684,6 +767,26 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3rzTjztkYhds8v8AS_pu1dAja5czZOYTYVKCTCgFlu6iqqXq4mUEA1Lfdtzoo3zS9zLzp8AzULlNSxedsOmISBzOLQsCLFO07v5bB4mWaTSG7gc64jIm4gDBSgFSekbyvYa5LaCynUhfn=w408-h544-k-no"
       ]
+    },
+    {
+      "name": "Lẩu Mê - Lẩu Bò, Lẩu Cá Gò Vấp",
+      "category": [
+        "Đồ ăn"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 300000,
+        "raw": "300k"
+      },
+      "address": "https://maps.app.goo.gl/vQ4WcP6ARcojAyQT7",
+      "realAddress": "312 Dương Quảng Hàm, An Nhơn",
+      "lat": 10.8313926605408,
+      "lng": 106.68762412948,
+      "openHours": "16:00 - 24:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "tansonhoa": [
@@ -708,6 +811,28 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/grass-cs/ACvplmP3ffz0WYW-dChIOYb-nzLqeYkL0g5rp1WtVAlR401Jxn_JDo-pBzMbaUs-YY1GEyGrSowlubcdpAUvHdCXzBR0iaAJp5OtqvF0IMVlkaULz2JMUfFf9qESbdCIf03oUG38PqLbMLtWbLNg=w600-h450-p-k-no"
       ]
+    }
+  ],
+  "tansonnhi": [
+    {
+      "name": "Nyan Tei - Cat cafe",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": "100k"
+      },
+      "address": "https://maps.app.goo.gl/9FQ25knNUCJsGzmj8",
+      "realAddress": "4 Lê Đình Thám, Tân Sơn Nhì",
+      "lat": 10.7981039771623,
+      "lng": 106.620474184658,
+      "openHours": "10:00 - 21:30",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "banco": [
@@ -923,6 +1048,27 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWXbHwOgtjGo-Xb43j-JHteO8PwoSeSaWaTyxwYjBY_pyzz4HxEYxtlarbcxGI2KeoozJ2Bdl4yUDJbJR8XoWALNMNcZxfd8CbHGtLGeJzSqaouXBJOfgWCr3SsODbjuqtWHUwvuzOZb0=w408-h543-k-no"
       ]
+    },
+    {
+      "name": "Auvery Cafe",
+      "category": [
+        "Ăn vặt",
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 150000,
+        "raw": "150k"
+      },
+      "address": "https://maps.app.goo.gl/NJBfv5LeLnndGJco9",
+      "realAddress": "14 Lê Ngô Cát, Xuân Hòa",
+      "lat": 10.7771022638638,
+      "lng": 106.685143106188,
+      "openHours": "8:00 - 22:30",
+      "note": "Bánh và cafe",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "vuonlai": [
@@ -1065,6 +1211,27 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8H4UiXio0M_YcCDZaLgq5aOKcC59la95uVTgyId4_31D6CGiUfmrnZuSFbjbK4tNEciPWMHuu-RDWW7nPi4KTaBdXk69_BFLlW3hu3F9uoWyB69WJXk6gUDET23iYil1iARI3P4EeXqU=w408-h524-k-no"
       ]
+    },
+    {
+      "name": "Sansan House",
+      "category": [
+        "Đồ ăn",
+        "Date"
+      ],
+      "priceRange": {
+        "min": 200000,
+        "max": 700000,
+        "raw": "200k - 700k"
+      },
+      "address": "https://maps.app.goo.gl/34UubL99LThSfUbM7",
+      "realAddress": "65 Xuân Thủy, An Khánh",
+      "lat": 10.8039966238887,
+      "lng": 106.733586410358,
+      "openHours": "11:00 - 23:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "thongtayhoi": [
@@ -1114,6 +1281,30 @@
       ]
     }
   ],
+  "caukieu": [
+    {
+      "name": "Purrfect Coffee",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": 100000
+      },
+      "address": "https://maps.app.goo.gl/kUrSSr666dYdJYen7",
+      "realAddress": "8-10 Hoa Trà, Ward 7, Cầu Kiệu",
+      "lat": 10.7979196581728,
+      "lng": 106.691555164417,
+      "openHours": "9:30 - 21:30",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": [
+        "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_9lnTCvx3zRtIwnF5Xp6rsYgqo6ge4MX3AQW0nJ1GWpVcc0vcLBhTLChA9qj1xyaLaQrL4NwZkUezDSw14pXQuG2p14MgnGbiXinth_2qypP6U_RUqiX6aNgFV74Db-hVOaK5pS6eFVE=w483-h240-k-no"
+      ]
+    }
+  ],
   "nhieuloc": [
     {
       "name": "Chamie Steak",
@@ -1138,6 +1329,48 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0ogf7-sshzJoTXm5LkmV4meYNlHplooAdDV68X1f3ZKKtLCnRemnmlEF5zRt2LsEYRfnnBc4B4NjBrARzfhpNq_IMnKjOBT5NAUHvmiH0qdjACvzlM9gcXgfSfXnf22-0XVI=w408-h271-k-no"
       ]
+    },
+    {
+      "name": "On the Upper Floor",
+      "category": [
+        "Đồ ăn",
+        "Coffee",
+        "Date"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 800000,
+        "raw": "800k"
+      },
+      "address": "https://maps.app.goo.gl/5eYjacLYG9fEfcWF7",
+      "realAddress": "540/19 Cách Mạng Tháng Tám, Nhiêu Lộc",
+      "lat": 10.7870057777963,
+      "lng": 106.667664227626,
+      "openHours": "7:30 - 23:30",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "Nhưỡng Brew-Station",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": "100k"
+      },
+      "address": "https://maps.app.goo.gl/rHWCGQsNfc1ZpVGb9",
+      "realAddress": "191A Trần Văn Đang, Quận 3",
+      "lat": 10.7847748416853,
+      "lng": 106.672714479759,
+      "openHours": "8:00 - 17:00",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "hoahung": [
@@ -1285,6 +1518,90 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLUiwtbA9f6Wog1qwdYPk-qvWloMlu3uWoIxbOoDL44ldsKJggqv4k9YqJjEEt5EbJ03UVhWTVlFOb7KreCnUHX6jwlpt2gXZJC2li669YZ7MgMHxgP2AysyFhPfU-UtPWk3gGcCJ0fgCC=w426-h240-k-no"
       ]
+    },
+    {
+      "name": "The Lăng Kính",
+      "category": [
+        "Đồ ăn",
+        "Date",
+        "Luxury"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 900000,
+        "raw": "900k"
+      },
+      "address": "https://maps.app.goo.gl/f1tM4VabD5JWLKon8",
+      "realAddress": "145 Nguyễn Trãi, Bến Thành",
+      "lat": 10.7689490595494,
+      "lng": 106.690036581604,
+      "openHours": "9:00 - 22:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "Auvery Cafe",
+      "category": [
+        "Ăn vặt",
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 150000,
+        "raw": "150k"
+      },
+      "address": "https://maps.app.goo.gl/T7ZDUuD14pJRNTVF7",
+      "realAddress": "54 Ký Con, St, Bến Thành",
+      "lat": 10.7664884094986,
+      "lng": 106.699366950923,
+      "openHours": "8:30 - 21:30",
+      "note": "Bánh và cafe",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "Baby Spoon",
+      "category": [
+        "Đồ ăn",
+        "Date"
+      ],
+      "priceRange": {
+        "min": 200000,
+        "max": 300000,
+        "raw": "200k - 300k"
+      },
+      "address": "https://maps.app.goo.gl/DUCTf6FHXQ96an9y9",
+      "realAddress": "200/23 Lê Thánh Tôn, Phường Bến Thành",
+      "lat": 10.7730596835474,
+      "lng": 106.696730855845,
+      "openHours": "11:00 - 14:30, 17:00 - 22:00",
+      "note": "Japanese Restaurant",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "Méo Meo Cat Cafe - Cafe thú cưng",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 100000,
+        "raw": "100k"
+      },
+      "address": "https://maps.app.goo.gl/YS9DnUcuNeyPE2Dh8",
+      "realAddress": "30 Phan Bội Châu, Bến Thành",
+      "lat": 10.7731507649676,
+      "lng": 106.698666225699,
+      "openHours": "9:00 - 22:00",
+      "note": "Cafe mèo",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "tanhung": [
@@ -1328,6 +1645,30 @@
       "lat": 10.8450568954872,
       "lng": 106.702731171153,
       "openHours": "7:00 - 22:00",
+      "note": "Chưa có acoustic",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": [
+        "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzpM-mSp-paThVtNmJ4a0zcYAkWbUg2Hny7CFEfBWouJQCqO3qduTJIG3ZxzAFf81jaeTRh5LN5V8ngJ4AG4AuIm8H-llxtrmjC26gshAGgeJOwmEn2LdwA9FL1cy7g0CJ_0seOwPxRvA=w426-h240-k-no"
+      ]
+    }
+  ],
+  "trungmytay": [
+    {
+      "name": "Cơm Bao Cấp Quận 12",
+      "category": [
+        "Đồ ăn"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 300000,
+        "raw": 300000
+      },
+      "address": "https://maps.app.goo.gl/F9ywB1oyYDvJNTuw6",
+      "realAddress": "87 Dương Thị Mười, Trung Mỹ Tây, Hồ Chí Minh, Vietnam",
+      "lat": 10.8600321964421,
+      "lng": 106.630463481613,
+      "openHours": "8:00 - 21:00",
       "note": "Chưa có acoustic",
       "isAllWeek": true,
       "isBestChoice": false,
