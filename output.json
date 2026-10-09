@@ -693,6 +693,26 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpVYMjmlaXCgSTrWyviTNvOgSv9u69PH5p1e1CzVOv7GgmMAwxkcZLst_10_r0RQwbiKabu40WTjNGMNSxq2F9yIIgcUk1DhiqPaenAf5zSKWFhBI1F27jmkPww6v_Z1u8zY9IFq0V9VUP=w408-h272-k-no"
       ]
+    },
+    {
+      "name": "Nắng Coffee & Tea 24h",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 80000,
+        "raw": 80000
+      },
+      "address": "https://maps.app.goo.gl/pthN9Q4xkt8uoNGx8",
+      "realAddress": "474 Đ.Trương Thị Hoa, Tân Thới Hiệp",
+      "lat": 10.8685635620317,
+      "lng": 106.637066710484,
+      "openHours": null,
+      "note": "Acoustic: CN (19:30 – 21:30 hoặc 20:00 – 22:00). Ko nên đi vì nước dở và dơ, phụ thu sau 22h",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "govap": [
@@ -857,6 +877,26 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVk_JN5epPoBZE4fEZmcAutFw62EdKXsriAPtSufMLLxP3NcvfDVZFOAj7C2-xap6dNCzfKH2Cl5otHsVXsKGPHizR92aJSZGzWZ1cFs2dvaqtWwLQBVbI6EFlQt0ZX9uSjcdDE_JoDKEL=w408-h725-k-no"
       ]
+    },
+    {
+      "name": "Tiệm Mì Mi An",
+      "category": [
+        "Đồ ăn"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 60000,
+        "raw": 60000
+      },
+      "address": "https://maps.app.goo.gl/JKs9mNe41ENJ7xtWA",
+      "realAddress": "2/24 Cao Thắng, Bàn Cờ",
+      "lat": 10.7695518426515,
+      "lng": 106.684985138655,
+      "openHours": "10:00 - 21:30",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "cauonglanh": [
@@ -915,7 +955,8 @@
       "name": "FEN Restaurant",
       "category": [
         "Date",
-        "Đồ ăn"
+        "Đồ ăn",
+        "Luxury"
       ],
       "priceRange": {
         "min": 200000,
@@ -929,9 +970,9 @@
       "openHours": "18:00 – 23:00",
       "note": null,
       "isAllWeek": true,
-      "isBestChoice": false,
+      "isBestChoice": true,
       "imageUrls": [
-        "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmttZR__Z_rJzeZPVGzUChRrRG_ArUzAX2n5qSiEv6srelnMVjFn8oNkfu8KzBoAKUpzluB37q0Oc6QAFc9D8u0WoTj76rmrqItIi7RCAZtlwbJchwiHTdqdbt4Gg1H2LnlC9DPfXUeMcA=w408-h306-k-no"
+        "https://res.cloudinary.com/dwzf11cwr/image/upload/v1791116345/zewjnu1y3e0vrhkqizu9.jpg"
       ]
     }
   ],
@@ -962,7 +1003,8 @@
     {
       "name": "Sip999 Kitchen & Bar",
       "category": [
-        "Đồ ăn"
+        "Đồ ăn",
+        "Date"
       ],
       "priceRange": {
         "min": 200000,
@@ -984,7 +1026,8 @@
     {
       "name": "a thăng eatery",
       "category": [
-        "Đồ ăn"
+        "Đồ ăn",
+        "Date"
       ],
       "priceRange": {
         "min": 200000,
@@ -1279,6 +1322,27 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkp9EVezcn0s8WM7PzxhHK-0Zt5C6raxXpK4y2In4h5m-7mgqDPuciUq8jFoUJ3I_4wl4ljTP5AtLJDGr_8lqbe3rhGjHCMBptGzB2YkLVAnrVddCd2xWui8AHdKZWBsn6OxspJ0M9rFpGU=w408-h306-k-no"
       ]
+    },
+    {
+      "name": "Mr.Tôm sushi Lê Văn Thọ",
+      "category": [
+        "Đồ ăn",
+        "Date"
+      ],
+      "priceRange": {
+        "min": 100000,
+        "max": 200000,
+        "raw": "100k - 200k"
+      },
+      "address": "https://maps.app.goo.gl/MwNnbiU4eihntexHA",
+      "realAddress": "364 Đ. Lê Văn Thọ, Thông Tây Hội",
+      "lat": 10.8478288879273,
+      "lng": 106.657459699446,
+      "openHours": "10:30 - 22:30",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "caukieu": [
@@ -1303,6 +1367,27 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_9lnTCvx3zRtIwnF5Xp6rsYgqo6ge4MX3AQW0nJ1GWpVcc0vcLBhTLChA9qj1xyaLaQrL4NwZkUezDSw14pXQuG2p14MgnGbiXinth_2qypP6U_RUqiX6aNgFV74Db-hVOaK5pS6eFVE=w483-h240-k-no"
       ]
+    },
+    {
+      "name": "Yue Dian",
+      "category": [
+        "Đồ ăn",
+        "Date"
+      ],
+      "priceRange": {
+        "min": 200000,
+        "max": 300000,
+        "raw": "200k - 300k"
+      },
+      "address": "https://maps.app.goo.gl/AqmdSjkPQefqbhwj9",
+      "realAddress": "93 Hoa Lan, Cầu Kiệu",
+      "lat": 10.7972482838335,
+      "lng": 106.689513752762,
+      "openHours": "11:30 - 22:00",
+      "note": "Nhà hàng Quảng Đông & Dimsum",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "nhieuloc": [
@@ -1675,6 +1760,28 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzpM-mSp-paThVtNmJ4a0zcYAkWbUg2Hny7CFEfBWouJQCqO3qduTJIG3ZxzAFf81jaeTRh5LN5V8ngJ4AG4AuIm8H-llxtrmjC26gshAGgeJOwmEn2LdwA9FL1cy7g0CJ_0seOwPxRvA=w426-h240-k-no"
       ]
+    }
+  ],
+  "phulam": [
+    {
+      "name": "Dánh Dánh - Kaya Toast và Chè Thanh Vị",
+      "category": [
+        "Ăn vặt"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 40000,
+        "raw": 40000
+      },
+      "address": "https://maps.app.goo.gl/nDknuwnpnjbFNeJX8",
+      "realAddress": "269/12 Bà Hom, Phú Lâm",
+      "lat": 10.7552832458787,
+      "lng": 106.62571535342,
+      "openHours": "16:00 - 22:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ]
 }
