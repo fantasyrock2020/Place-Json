@@ -578,6 +578,72 @@
       "isAllWeek": true,
       "isBestChoice": false,
       "imageUrls": []
+    },
+    {
+      "name": "Tables 157 - Dine.Wine.Share (Ho Chi Minh City)",
+      "category": [
+        "Đồ ăn",
+        "Date",
+        "Luxury"
+      ],
+      "priceRange": {
+        "min": 1000000,
+        "max": null,
+        "raw": "1tr+"
+      },
+      "address": "https://maps.app.goo.gl/hytfZc53qxW7ie1WA",
+      "realAddress": "157 Đồng Khởi, Sài Gòn",
+      "lat": 10.7759638153742,
+      "lng": 106.703125501662,
+      "openHours": "11:00 - 14:00, 17:30 – 23:30",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "The Refinery Restaurant",
+      "category": [
+        "Đồ ăn",
+        "Date",
+        "Luxury"
+      ],
+      "priceRange": {
+        "min": 1000000,
+        "max": null,
+        "raw": "1tr+"
+      },
+      "address": "https://maps.app.goo.gl/d6S9Lp7gF1XrfaKSA",
+      "realAddress": "74 Hai Bà Trưng, Sài Gòn",
+      "lat": 10.7786357197481,
+      "lng": 106.703488813286,
+      "openHours": "11:00 - 23:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "L'Entrecote - Social Meating",
+      "category": [
+        "Luxury",
+        "Date",
+        "Đồ ăn"
+      ],
+      "priceRange": {
+        "min": 1000000,
+        "max": null,
+        "raw": "1tr+"
+      },
+      "address": "https://maps.app.goo.gl/eHeK3Chzds4bMiyeA",
+      "realAddress": "63 Đông Du, Sài Gòn",
+      "lat": 10.7755262066365,
+      "lng": 106.704188923926,
+      "openHours": "11:00 - 14:00, 16:00 – 22:00",
+      "note": "Steak house",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "giadinh": [
@@ -919,7 +985,32 @@
       "isAllWeek": true,
       "isBestChoice": true,
       "imageUrls": [
-        "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlG5BTZgYJ_mubH34XwhN8bUTxpEo_IFeEI0IHRHGLIxx_FTyVRaRtdRFVAhDf7V9uwEfMU_sU2A27V4zhfYBNgCwBpLf7t87bxGQvMbvo2TduTVfGP9uYQ8eyK_28cqbIjdTHZ=w408-h306-k-no"
+        "https://res.cloudinary.com/dwzf11cwr/image/upload/v1795754968/mfwzcfxuhbvpgenfimc6.jpg"
+      ]
+    },
+    {
+      "name": "Tiệm Mì Ý Mùa Hè",
+      "category": [
+        "Đồ ăn",
+        "Date"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 400000,
+        "raw": "400k"
+      },
+      "address": "https://maps.app.goo.gl/nkwZcsFKMT4dfCMB9",
+      "realAddress": "6a/5 Nguyễn Cảnh Chân, Cầu Ông Lãnh",
+      "lat": 10.7606676984139,
+      "lng": 106.686480241423,
+      "openHours": "11:00 - 22:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": [
+        "https://res.cloudinary.com/dwzf11cwr/image/upload/v1795754860/lu2zy2dd6orfh9npgdje.png",
+        "https://res.cloudinary.com/dwzf11cwr/image/upload/v1795754859/psmzcu1abikvlvacgasi.jpg",
+        "https://res.cloudinary.com/dwzf11cwr/image/upload/v1795754860/eqx6wqdu5kxd2r1nk8ty.jpg"
       ]
     }
   ],
@@ -1779,6 +1870,49 @@
       "lng": 106.62571535342,
       "openHours": "16:00 - 22:00",
       "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "Mười Một Eatery",
+      "category": [
+        "Date",
+        "Đồ ăn"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 200000,
+        "raw": "200K"
+      },
+      "address": "https://maps.app.goo.gl/nhy2YyimcesjcgSv6",
+      "realAddress": "27 Đường số 11, Phú Lâm",
+      "lat": 10.7530109145053,
+      "lng": 106.626662272041,
+      "openHours": "16:00 - 22:00",
+      "note": "Pizza + Mỳ Ý",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    }
+  ],
+  "donghungthuan": [
+    {
+      "name": "Tiệm cà phê Mơ",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 40000,
+        "raw": 40000
+      },
+      "address": "https://maps.app.goo.gl/gLB47zCUNuXk4tTs6",
+      "realAddress": "DN6, Đông Hưng Thuận",
+      "lat": 10.8461187560806,
+      "lng": 106.62405667036,
+      "openHours": "6:30 - 22:30",
+      "note": "Acoustic: T7 (19:30 - 21:30)",
       "isAllWeek": true,
       "isBestChoice": false,
       "imageUrls": []
