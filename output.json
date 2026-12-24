@@ -188,7 +188,8 @@
       "name": "Blanc. Restaurant Saigon",
       "category": [
         "Luxury",
-        "Date"
+        "Date",
+        "Đồ ăn"
       ],
       "priceRange": {
         "min": 1000000,
@@ -641,6 +642,28 @@
       "lng": 106.704188923926,
       "openHours": "11:00 - 14:00, 16:00 – 22:00",
       "note": "Steak house",
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
+    },
+    {
+      "name": "Rokusho Saigon",
+      "category": [
+        "Đồ ăn",
+        "Date",
+        "Luxury"
+      ],
+      "priceRange": {
+        "min": 1000000,
+        "max": null,
+        "raw": "1tr+"
+      },
+      "address": "https://maps.app.goo.gl/r2fVKtAfnW8Zk8iu7",
+      "realAddress": "02 Thi Sách, Sài Gòn",
+      "lat": 10.776896655546,
+      "lng": 106.706068510054,
+      "openHours": "17:00 - 1:00",
+      "note": null,
       "isAllWeek": true,
       "isBestChoice": false,
       "imageUrls": []
@@ -1203,6 +1226,28 @@
       "isAllWeek": true,
       "isBestChoice": false,
       "imageUrls": []
+    },
+    {
+      "name": "The Palm - Rooftop Restaurant and Bar in Ho Chi Minh City",
+      "category": [
+        "Đồ ăn",
+        "Date",
+        "Luxury"
+      ],
+      "priceRange": {
+        "min": 1000000,
+        "max": null,
+        "raw": "1tr+"
+      },
+      "address": "https://maps.app.goo.gl/D3h9rmqFYnwpXWnq6",
+      "realAddress": "10A Phạm Ngọc Thạch, Xuân Hòa",
+      "lat": 10.7827015528181,
+      "lng": 106.696863618268,
+      "openHours": "6:30 - 10:30,\n16:00 - 23:00",
+      "note": "Modern French restaurant",
+      "isAllWeek": false,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "vuonlai": [
@@ -1479,6 +1524,27 @@
       "isAllWeek": true,
       "isBestChoice": false,
       "imageUrls": []
+    },
+    {
+      "name": "CHIIK Steak & Pasta Phú Nhuận",
+      "category": [
+        "Đồ ăn",
+        "Date"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 500000,
+        "raw": "500k"
+      },
+      "address": "https://maps.app.goo.gl/8AYtgu3mpcRJawad7",
+      "realAddress": "78 Cù Lao, Cầu Kiệu",
+      "lat": 10.796678322169,
+      "lng": 106.688073524354,
+      "openHours": "11:00 - 22:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "nhieuloc": [
@@ -1572,6 +1638,26 @@
       "imageUrls": [
         "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkU_8MhyIcc0TBc5yJQs3steqB7Ng7vdgFDdXjJImSNXJEah9HV9EcaKbO0CadJON12OlhvRzR9W2id4vTgB2TBxHoA_To-aU510nfPEist8LLUPa5VGgzTmGu6kO4mbBIyAYEKMQ=w408-h544-k-no"
       ]
+    },
+    {
+      "name": "Meowfia Cafeteria & Cat Playground",
+      "category": [
+        "Coffee"
+      ],
+      "priceRange": {
+        "min": null,
+        "max": 90000,
+        "raw": "90k"
+      },
+      "address": "https://maps.app.goo.gl/T4yrnpKFz52rUAZr8",
+      "realAddress": "Tô Hiến Thành, Cư xá Bắc Hải",
+      "lat": 10.7818972104568,
+      "lng": 106.6671529527,
+      "openHours": "9:00 - 21:00",
+      "note": null,
+      "isAllWeek": true,
+      "isBestChoice": false,
+      "imageUrls": []
     }
   ],
   "tanhoa": [
